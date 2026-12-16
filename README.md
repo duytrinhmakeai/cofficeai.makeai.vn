@@ -16,7 +16,7 @@
   &nbsp;·&nbsp;
   <a href="https://cofficeai.makeai.vn/#hoi-dap">❓ Hỏi đáp</a>
   &nbsp;·&nbsp;
-  <a href="mailto:cofficeai@makeai.vn?subject=%C4%90%C4%83ng%20k%C3%BD%20d%C3%B9ng%20th%E1%BB%AD%20COffice%20AI">✉️ Đăng ký dùng thử</a>
+  <a href="mailto:contact@makeai.vn?subject=%C4%90%C4%83ng%20k%C3%BD%20d%C3%B9ng%20th%E1%BB%AD%20COffice%20AI">✉️ Đăng ký dùng thử</a>
 </p>
 
 <p align="center">
@@ -100,6 +100,10 @@ Chi tiết từng năng lực: [cofficeai.makeai.vn/#nang-luc](https://cofficeai
   [Pitch deck (PowerPoint, kèm ghi chú)](https://cofficeai.makeai.vn/tai-lieu/COffice-AI-Pitch-Deck-2026.pptx)
 - [So sánh với Claude Cowork, ChatGPT Work, OpenClaw](https://cofficeai.makeai.vn/#so-sanh)
 
+## Góp ý & báo lỗi
+
+Gặp lỗi hay có ý tưởng? [Mở một issue](https://github.com/duytrinhmakeai/cofficeai.makeai.vn/issues/new/choose) — hoặc ngay trong ứng dụng, gõ `/gop-y` ở ô chat (hay vào **Cài đặt › Giới thiệu › Góp ý & báo lỗi**) để tự điền phiên bản và thông tin máy. Việc riêng tư, bảo mật: [contact@makeai.vn](mailto:contact@makeai.vn).
+
 ## Yêu cầu hệ thống
 
 - Windows 10 hoặc 11, 64-bit.
@@ -109,10 +113,10 @@ Chi tiết từng năng lực: [cofficeai.makeai.vn/#nang-luc](https://cofficeai
 ## Liên hệ
 
 - Trang chủ: **[cofficeai.makeai.vn](https://cofficeai.makeai.vn/)**
-- Email: [cofficeai@makeai.vn](mailto:cofficeai@makeai.vn)
+- Email: [contact@makeai.vn](mailto:contact@makeai.vn)
 - Facebook: [facebook.com/COfficeAI](https://facebook.com/COfficeAI)
 - MakeAI: [makeai.vn](https://makeai.vn)
-- Tư vấn triển khai cho tổ chức: [gửi yêu cầu](mailto:cofficeai@makeai.vn?subject=T%C6%B0%20v%E1%BA%A5n%20tri%E1%BB%83n%20khai%20COffice%20AI%20cho%20t%E1%BB%95%20ch%E1%BB%A9c)
+- Tư vấn triển khai cho tổ chức: [gửi yêu cầu](mailto:contact@makeai.vn?subject=T%C6%B0%20v%E1%BA%A5n%20tri%E1%BB%83n%20khai%20COffice%20AI%20cho%20t%E1%BB%95%20ch%E1%BB%A9c)
 
 ---
 

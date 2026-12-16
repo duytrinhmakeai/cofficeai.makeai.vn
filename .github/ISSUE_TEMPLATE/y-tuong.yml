@@ -1,0 +1,32 @@
+name: Ý tưởng / Góp ý
+description: Đề xuất tính năng mới hoặc góp ý để COffice AI tốt hơn.
+title: "[Ý tưởng] "
+labels: ["y-tuong"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mọi ý tưởng đều đáng giá! Bạn cũng có thể gõ `/gop-y` ngay trong ô chat của COffice AI.
+
+        Trang này **công khai**, đừng dán thông tin nội bộ hay riêng tư.
+  - type: textarea
+    id: van-de
+    attributes:
+      label: Bạn đang gặp khó khăn gì?
+      description: Công việc nào đang mất thời gian, hay điều gì chưa thuận tiện?
+    validations:
+      required: true
+  - type: textarea
+    id: de-xuat
+    attributes:
+      label: Bạn đề xuất gì?
+    validations:
+      required: true
+  - type: dropdown
+    id: muc-can
+    attributes:
+      label: Mức cần thiết
+      options:
+        - Rất cần, đang cản trở công việc
+        - Có thì tốt hơn
+        - Ý tưởng cho sau này

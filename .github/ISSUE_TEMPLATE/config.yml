@@ -1,0 +1,12 @@
+# Blank issues stay on: the app opens /issues/new with a prefilled title and body.
+blank_issues_enabled: true
+contact_links:
+  - name: Việc riêng tư, bảo mật hoặc tư vấn triển khai
+    url: mailto:contact@makeai.vn
+    about: Gửi email cho đội COffice AI, không hiển thị công khai.
+  - name: Nhắn tin qua Facebook
+    url: https://facebook.com/COfficeAI
+    about: Trò chuyện nhanh với đội COffice AI.
+  - name: Tải bản mới nhất
+    url: https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/latest
+    about: Nhiều lỗi đã được sửa ở phiên bản mới, hãy cập nhật trước khi báo.
